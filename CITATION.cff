@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Se você usar este jogo em pesquisa ou ensino, por favor cite-o como abaixo."
+title: "Desafio Metalúrgico: jogo de trivia para revisão de conteúdos de Metalurgia"
+version: 1.0.0
+date-released: 2026-11-26
+type: software
+license: CC-BY-4.0
+language: por
+url: "https://carangrinho-tech.github.io/desafio-metalurgico/"
+repository-code: "https://github.com/carangrinho-tech/desafio-metalurgico"
+authors:
+  - family-names: "Cunha"
+    given-names: "Pedro Henrique Costa Pereira da"
+    affiliation: "Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso do Sul"
+abstract: "Jogo de perguntas e respostas (trivia) para dispositivos móveis, com 30 questões de Metalurgia Extrativa, Metalurgia Física e Metalurgia da Transformação, voltado a estudantes de cursos técnicos de nível médio. Cada área é apresentada por um personagem que lê as perguntas em voz sintetizada, com feedback e explicação após cada resposta."
+keywords:
+  - metalurgia
+  - ensino técnico
+  - gamificação
+  - jogo educacional
+  - trivia
